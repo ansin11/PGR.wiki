@@ -20,12 +20,12 @@ class CfgFunctions {
 
 Both renaming the `PGR` folder and placing the `PGR` folder in a subfolder of the mission folder is possible. In either case, the paths in the include-macros in `description.ext` as well as the path in [line 2](../blob/master/functions.hpp#L2) of the `functions.hpp` file in the `PGR` folder have to be adjusted.
 
-## Getting Started
-In keeping with its simple purpose, PGR is easy to work with: The only public function is [[PGR_fnc_createDialog]]. It is used to create the Player Groups and Roles dialog, for instance in conjunction with the `addAction` command ...
+## Using PGR
+In keeping with its simple purpose, PGR is easy to work with: The only public function is [[PGR_fnc_createDialog]], which is used to create the Player Groups and Roles dialog.<br>
+The following two examples show how [[PGR_fnc_createDialog]] can be used to make the PGR dialog available to the player:
 ```sqf
 player addAction ["Show Player Roles", { call PGR_fnc_createDialog; }, nil, 1.5, false];
 ```
-... or in the diary:
 ```sqf
 player createDiaryRecord ["Diary", ["Player Groups and Roles", "Click <executeClose expression='call PGR_fnc_createDialog;'>here</executeClose> to see player groups and roles."]];
 ```
