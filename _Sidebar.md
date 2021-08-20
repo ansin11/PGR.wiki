@@ -1,3 +1,3 @@
-* [[How To Use]]
+* [[Getting Started]]
 * Public Functions
   * [[PGR_fnc_createDialog]]
