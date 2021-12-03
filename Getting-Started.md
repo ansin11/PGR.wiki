@@ -1,14 +1,10 @@
 ## Including The Files
-Since PGR is not a mod, its files have to be both added to the mission folder and included in the config manually.
+Since PGR is not a mod, its files have to be added to the mission folder and the mission config manually.
 1. Download and unpack the PGR files. If necessary, rename the folder to `PGR`.
 2. Place the `PGR` folder in the mission root folder.
 3. If it does not exist yet, create the `description.ext` file in the mission root folder.
 4. <div>
-Add the following lines to `description.ext`:
-* `#include "PGR\dialog.hpp"`
-* `#include "PGR\functions.hpp"` (this line has to be placed inside the `CfgFunctions` class)
-
-<br>Assuming it was empty before, the `description.ext` should now look like this:
+Merge the following into `description.ext`:
 ```hpp
 #include "PGR\dialog.hpp"
 
